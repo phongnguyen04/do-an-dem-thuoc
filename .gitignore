@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+runs/
+
+# model
+*.pt
+
+# video
+*.mp4
+
+# vscode
+.vscode/
+
+# image
+*.jpg
+*.png

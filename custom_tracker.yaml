@@ -1,0 +1,9 @@
+# custom_tracker.yaml
+tracker_type: bytetrack
+track_high_thresh: 0.3
+track_low_thresh: 0.1
+new_track_thresh: 0.4
+track_buffer: 120
+match_thresh: 0.9
+gmc_method: sparseOptFlow   # <-- Thêm dòng này để AI không bị lỗi
+fuse_score: True            # <-- Thêm dòng này để sửa dứt điểm lỗi fuse_score
